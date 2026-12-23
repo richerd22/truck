@@ -1,0 +1,59 @@
+# The Truck: how ice cream truck music works - the tunes, the music boxes, Turkey in the Straw, the noise rules and the trucks
+
+> An independent, cited field guide to ice cream truck music: the bells before it, the small companies that build the music boxes, the Mister Softee jingle and the rest of the songbook, the history of Turkey in the Straw, musical vendors around the world, the noise rules from New York to England, how the truck works and what it costs to run one.
+
+Independent cited field guide, 22,189 words, 319 sources, updated December 2026. Independent. Not affiliated with any vendor, brand, manufacturer or regulator. General information, not legal advice.
+
+## Sections
+- [What that tune is](https://truck.cold.fyi/basics/): The music is a doorbell for a shop that moves: a small electronic box plays a short loop through a horn speaker so people indoors know to come out. The tune is usually an old one that nobody has to pay for, which is why "The Entertainer" and "Pop Goes the Weasel" turn up in one town after another. The tinny tone and the droop as the truck goes by both have plain physical causes.
+- [Bells, cries and hokey-pokey](https://truck.cold.fyi/history/): Street sellers cried their ice cream and rang hand bells for it in the 1800s. Harry Burt put bobsled bells on refrigerated trucks in Ohio in 1922, and a Los Angeles operator swapped bells for a mechanical tune during the Depression. Music began to take over after World War II, and by the early 1960s soft serve fleets on both sides of the Atlantic had a theme.
+- [The box on the dashboard](https://truck.cold.fyi/musicbox/): Most American ice cream truck music comes out of a small 12-volt box made by Nichols Electronics, a family firm in Richfield, Minnesota. The early boxes were real music boxes, in which a turning cylinder or metal disc sounded pieces of tuned steel with a guitar-style pickup behind them. Today the tunes sit on a chip and leave through a horn speaker. Britain has its own makers, Harvin and Whitby Morrison among them, and its own horn.
+- [The songbook](https://truck.cold.fyi/songs/): Ice cream trucks mostly play tunes that were old before the trucks were, because old tunes are familiar, simple and free of royalties. The big exception in the United States is the Mister Softee jingle, a radio ad from about 1960 that became a registered trademark. British vans borrowed more freely from television, film and one very successful cone commercial.
+- [The trouble with Turkey in the Straw](https://truck.cold.fyi/turkey/): The melody began in British and Irish dance music and became a common American fiddle tune. By 1834 it was also in print as a blackface minstrel song, and in 1916 Columbia released a version with a racial slur in its title. Good Humor asked drivers to stop playing it in August 2020, and Nichols Electronics, the main American maker of truck music boxes, stopped selling it.
+- [The rest of the world has a tune too](https://truck.cold.fyi/world/): Britain, Australia and New Zealand got "Greensleeves," Sweden got a jingle its own composer disowned, and Hong Kong got a Strauss waltz. Elsewhere the same trick sells sweet potatoes, tofu, cooking gas and scrap collection, and in Taiwan it takes out the trash. In every case it's a sound people know well enough to run toward.
+- [Turn it off when you park](https://truck.cold.fyi/noise/): The usual compromise on ice cream truck music is that it may play while the truck rolls and must stop when the truck does. New York City settled on that in 2005 after its mayor tried to silence the jingle; England allows 12 seconds at a time, noon to 7 p.m. Everything here is general information, not legal advice, and local codes change.
+- [The truck itself](https://truck.cold.fyi/machine/): An ice cream truck is either a freezer on wheels or a small dairy plant on wheels. Trucks with wrapped bars freeze metal plates overnight and coast on the cold all day; soft serve trucks make the product on board and need an engine, a generator or a large battery to do it. The rest is safety gear, plumbing and paperwork.
+- [The business of the route](https://truck.cold.fyi/trade/): An ice cream truck is a small freezer business with a territory attached. The driver may own the truck, rent it by the day or work for a share of the takings, and most of the year's money has to come in between spring and early fall. Names and territories are worth enough that people have gone to federal court over them.
+- [Is the truck still coming?](https://truck.cold.fyi/now/): Yes, though to fewer streets. The big fleets are a fraction of their mid-century size, fuel and insurance have climbed, and a growing share of trucks earn their living at parties and school events. The newest ones text ahead, take payment online and, in a few cases, run on batteries.
+
+## Tools and data
+- What ice cream trucks play: the tunes and where they come from: https://truck.cold.fyi/tunes/ (data https://truck.cold.fyi/tunes.json)
+- Ice cream truck music boxes: makers and models: https://truck.cold.fyi/makers/ (data https://truck.cold.fyi/makers.json)
+- Musical street vendors around the world: https://truck.cold.fyi/calls/ (data https://truck.cold.fyi/calls.json)
+- Ice cream truck rules: sound, hours, vending and safety by place: https://truck.cold.fyi/rules/ (data https://truck.cold.fyi/rules.json)
+- https://truck.cold.fyi/sections.json, https://truck.cold.fyi/sources.json, https://truck.cold.fyi/timeline.json
+- Everything on one page: https://truck.cold.fyi/all/
+
+## Sister guides
+- https://testcard.cold.fyi/ - The Test Card: what TV showed when nothing was on
+- https://chime.cold.fyi/ - The Chime: how short sounds work
+- https://library.cold.fyi/ - The Library: how library music works
+- https://hold.cold.fyi/ - The Hold: how hold music works
+- https://mic.cold.fyi/ - The Mic: how microphones work
+- https://fog.cold.fyi/ - The Fog: how stage fog and haze work
+- https://alarm.cold.fyi/ - The Alarm: how cities raise the alarm
+- https://rider.cold.fyi/ - The Rider: what's really in an artist rider
+- https://screen.cold.fyi/ - The Screen: how screens and show visuals work
+- https://tape.cold.fyi/ - The Tape: how magnetic tape works
+- https://neon.cold.fyi/ - The Neon: how signs light up the world
+- https://merch.cold.fyi/ - The Merch: the band t-shirt economy
+- https://split.cold.fyi/ - The Split: how a song gets paid
+- https://flyer.cold.fyi/ - The Flyer: gig posters and party flyers
+- https://stack.cold.fyi/ - The Stack: how sound systems work
+- https://run.cold.fyi/ - The Run: how touring works
+- https://exit.cold.fyi/ - The Exit: the American highway exit and the strip mall
+- https://finale.cold.fyi/ - The Finale: how fireworks work
+- https://beam.cold.fyi/ - The Beam: how lasers work
+- https://noise.cold.fyi/ - The Noise: every sound in a city
+- https://wristband.cold.fyi/ - The Wristband: how music festivals work
+- https://showfile.cold.fyi/ - The Show File: how a dance music show is made
+- https://flip.cold.fyi/ - The Flip: how sampling works
+- https://groove.cold.fyi/ - The Groove: how a vinyl record is made
+- https://radiowheel.cold.fyi/ - The Radio Wheel: every GTA radio station, song and talk show
+- https://polo.cold.fyi/ - Polo: how Coachella works
+- https://lastcall.cold.fyi/ - Last Call: how nightlife works
+- https://tickets.cold.fyi/ - The Ticket: how a concert ticket gets from artist to fan
+- https://airwaves.cold.fyi/ - The Airwaves: every radio signal over a city
+- https://streetcode.cold.fyi/ - Street Code: every mark on the street
+- https://works.cold.fyi/ - How a City Works: the systems under every street
+- https://penamnesty.cold.fyi/ - The Pens Went Away: pharma swag

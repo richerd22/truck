@@ -1,0 +1,92 @@
+[
+ {
+  "term": "Comb",
+  "definition": "The row of tuned steel teeth in a music box, plucked by pins or a disc.",
+  "section": "musicbox",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200811/2008.11.12.01.html"
+ },
+ {
+  "term": "Pinned cylinder",
+  "definition": "A rotating drum with pins placed so that each one sounds a note at the right moment in the tune.",
+  "section": "musicbox",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200606/2006.06.10.03.html"
+ },
+ {
+  "term": "Disc movement",
+  "definition": "A music box mechanism that plays interchangeable metal discs, so the tune can be changed.",
+  "section": "musicbox",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "term": "Magnetic pickup",
+  "definition": "A coil and magnet that turn the vibration of steel into an electrical signal, as on an electric guitar.",
+  "section": "musicbox",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200811/2008.11.12.01.html"
+ },
+ {
+  "term": "Melody chip",
+  "definition": "An integrated circuit with tunes stored in it, such as the Holtek HT3894 used in the original Omni.",
+  "section": "musicbox",
+  "source_url": "https://gizmodo.com/the-ghost-in-the-ice-cream-machine-1844339832"
+ },
+ {
+  "term": "Horn speaker",
+  "definition": "A weatherproof public address speaker, usually 8 ohms, that projects high notes a long way.",
+  "section": "musicbox",
+  "source_url": "https://opossum-icosahedron-4d6h.squarespace.com/installation-1"
+ },
+ {
+  "term": "Driver unit",
+  "definition": "The part that produces the sound behind a horn; the horn makes it louder.",
+  "section": "musicbox",
+  "source_url": "https://www.whitbymorrison.com/shop/chime-driver-unit"
+ },
+ {
+  "term": "Negative ground",
+  "definition": "A vehicle electrical system with the battery negative tied to the chassis, which Nichols boxes require.",
+  "section": "musicbox",
+  "source_url": "https://opossum-icosahedron-4d6h.squarespace.com/faq"
+ },
+ {
+  "term": "Cold plate",
+  "definition": "A sealed plate of salt solution frozen overnight that keeps a truck freezer cold through the day.",
+  "section": "machine",
+  "source_url": "https://cnelson.com/resources/frequently-asked-questions"
+ },
+ {
+  "term": "Eutectic solution",
+  "definition": "A salt mixture made to freeze and thaw at one chosen temperature.",
+  "section": "machine",
+  "source_url": "https://cnelson.com/resources/frequently-asked-questions"
+ },
+ {
+  "term": "Overrun",
+  "definition": "The percentage by which ice cream mix grows in volume as air is worked in.",
+  "section": "machine",
+  "source_url": "https://books.lib.uoguelph.ca/icecreamtechnologyebook/chapter/overrun-calculations"
+ },
+ {
+  "term": "Air meter",
+  "definition": "The small calibrated opening on a soft serve machine that sets how much air goes in.",
+  "section": "machine",
+  "source_url": "https://cdn.shopify.com/s/files/1/0288/6536/4012/files/GEN-5099_Manual_185242_11-14-16.pdf"
+ },
+ {
+  "term": "Direct drive",
+  "definition": "A system that runs the ice cream machine from the van engine, with no separate generator.",
+  "section": "machine",
+  "source_url": "https://www.whitbymorrison.com/uncategorized/the-history-of-the-ice-cream-van"
+ },
+ {
+  "term": "Self-pasteurizing machine",
+  "definition": "A soft serve machine that heats its own mix and surfaces, then chills them again, to control bacteria.",
+  "section": "machine",
+  "source_url": "https://www.coventry.gov.uk/downloads/file/18647/soft-ice-cream"
+ },
+ {
+  "term": "Stop signal arm",
+  "definition": "A hinged sign that swings out from the truck when it stops to sell.",
+  "section": "machine",
+  "source_url": "https://prdext3.cga.ct.gov/2021/ACT/PA/pdf/2021PA-00020-R00SB-00608-PA.pdf"
+ }
+]

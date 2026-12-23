@@ -1,0 +1,182 @@
+[
+ {
+  "name": "Pied Piper-Melody Player 6-226",
+  "maker": "Schulmerich Electronics",
+  "country": "United States",
+  "year": "1960",
+  "kind": "Mechanical",
+  "sound": "Comb and drum, five-tube amplifier",
+  "known_for": "Built for Mister Softee; year is a collector estimate",
+  "source_url": "https://radiomuseum.org/r/schulmeric_mister_softee_pied_piper_melody_player_6_226.html"
+ },
+ {
+  "name": "Nichols cylinder box",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "1960",
+  "kind": "Mechanical",
+  "sound": "Wind-up cylinder movement",
+  "known_for": "Cut the price from $125 to $80; year is approximate",
+  "source_url": "https://thehustle.co/the-company-that-has-a-monopoly-on-ice-cream-truck-music"
+ },
+ {
+  "name": "Omni II",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "2018",
+  "kind": "Digital",
+  "sound": "32 songs, half in the old mechanical style",
+  "known_for": "Listed at $275",
+  "source_url": "https://opossum-icosahedron-4d6h.squarespace.com/overview"
+ },
+ {
+  "name": "Carillon Chime with amplifier",
+  "maker": "Whitby Morrison",
+  "country": "United Kingdom",
+  "year": "2026",
+  "kind": "Electronic",
+  "sound": "3 tunes chosen from almost 100",
+  "known_for": "Plugs into existing electronic Harvin systems; £395; year is the date of the listing",
+  "source_url": "https://www.whitbymorrison.com/shop/carillon-chime-with-amplifier"
+ },
+ {
+  "name": "Good Humor truck bells",
+  "maker": "Harry Burt",
+  "country": "United States",
+  "year": "",
+  "kind": "Bell or chime",
+  "sound": "Bells",
+  "known_for": "Bells taken from the family bobsled",
+  "source_url": "https://www.smithsonianmag.com/arts-culture/the-sound-of-success-mobile-food-truck-edition-166687391/"
+ },
+ {
+  "name": "West Coast Organ Co. carillon box",
+  "maker": "West Coast Organ Co. (L. Bacigalupi)",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "10 steel bars struck by mallets, magnetic pickups",
+  "known_for": "Nine-second Good Humor loop; plywood case",
+  "source_url": "https://www.mmdigest.com/Archives/Digests/200606/2006.06.10.03.html"
+ },
+ {
+  "name": "Ralston prototype",
+  "maker": "John Ralston, Swelltime Ice Cream",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "Toy cylinder music box through a tube amplifier",
+  "known_for": "Built by an ice cream truck driver",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "name": "Hueffein and Koditek disc box",
+  "maker": "Hueffein and Koditek",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "Disc-type music box",
+  "known_for": "Made in California for a short time",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "name": "Nelson disc box",
+  "maker": "Nelson Company, later merged with Stromberg-Carlson",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "Thorens comb playing six-inch metal discs",
+  "known_for": "Credited with the first mass-produced ice cream truck chime music",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "name": "Schulmerich comb chime box",
+  "maker": "Schulmerich Electronics",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "Amplified comb",
+  "known_for": "Developed as a church bell substitute",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "name": "Nichols disc box",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "",
+  "kind": "Mechanical",
+  "sound": "Thorens disc movement, transistor amplifier",
+  "known_for": "Lighter load on the battery",
+  "source_url": "https://mroberts1.github.io/fsu-game-studies-fa25/pdf/ice-cream-music.pdf"
+ },
+ {
+  "name": "Digital II",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "",
+  "kind": "Digital",
+  "sound": "8 songs",
+  "known_for": "Company flagship in 2016",
+  "source_url": "https://www.thecurrent.org/feature/2016/07/26/the-leading-manufacturer-of-music-boxes-for-ice-cream-trucks-calls-minnesota-home"
+ },
+ {
+  "name": "Omni",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "",
+  "kind": "Digital",
+  "sound": "Holtek HT3894 melody chip",
+  "known_for": "The \"Hello\" voice; adjustable pause between repeats",
+  "source_url": "https://gizmodo.com/the-ghost-in-the-ice-cream-machine-1844339832"
+ },
+ {
+  "name": "Mark IV",
+  "maker": "Nichols Electronics",
+  "country": "United States",
+  "year": "",
+  "kind": "Digital",
+  "sound": "One programmed song, up to 59 seconds",
+  "known_for": "Custom tunes; listed at $250",
+  "source_url": "https://opossum-icosahedron-4d6h.squarespace.com/overview"
+ },
+ {
+  "name": "Harvin ECO1",
+  "maker": "Harvin",
+  "country": "United Kingdom",
+  "year": "",
+  "kind": "Electronic",
+  "sound": "1 tune",
+  "known_for": "Pairs with the Pied Piper A2 amplifier; from a collector's setup guide",
+  "source_url": "https://theamazingchimecol.wixsite.com/chimecollector/chimes-setup-help"
+ },
+ {
+  "name": "Harvin ECO3",
+  "maker": "Harvin",
+  "country": "United Kingdom",
+  "year": "",
+  "kind": "Electronic",
+  "sound": "3 tunes",
+  "known_for": "Has a speed adjuster; from a collector's setup guide",
+  "source_url": "https://theamazingchimecol.wixsite.com/chimecollector/chimes-setup-help"
+ },
+ {
+  "name": "Harvin Fusion 1",
+  "maker": "Harvin",
+  "country": "United Kingdom",
+  "year": "",
+  "kind": "Electronic",
+  "sound": "1 tune, amplifier built in",
+  "known_for": "An ECO1 and a Pied Piper A2 in one case; from a collector's setup guide",
+  "source_url": "https://theamazingchimecol.wixsite.com/chimecollector/chimes-setup-help"
+ },
+ {
+  "name": "Harvin Pied Piper 3",
+  "maker": "Harvin",
+  "country": "United Kingdom",
+  "year": "",
+  "kind": "Electronic",
+  "sound": "3 tunes, amplifier built in",
+  "known_for": "Speed adjuster and amplifier in one case; from a collector's setup guide",
+  "source_url": "https://theamazingchimecol.wixsite.com/chimecollector/chimes-setup-help"
+ }
+]

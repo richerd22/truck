@@ -1,0 +1,42 @@
+[
+ {
+  "q": "Why do ice cream trucks play music?",
+  "a": "To tell people indoors that a moving shop has arrived. It does the job that street cries and hand bells did before trucks.",
+  "section": "basics"
+ },
+ {
+  "q": "What song do ice cream trucks play?",
+  "a": "In the US, often The Entertainer, Pop Goes the Weasel or Turkey in the Straw, though some operators have dropped the last one. In Britain, Australia and New Zealand the tune most associated with vans is Greensleeves.",
+  "section": "basics"
+ },
+ {
+  "q": "Why does ice cream truck music sound off-key?",
+  "a": "Music boxes favor high notes, small horn speakers cannot reproduce low ones, and too much volume distorts the sound. Motion adds a pitch drop as the truck passes.",
+  "section": "basics"
+ },
+ {
+  "q": "Do ice cream truck drivers get tired of the music?",
+  "a": "Drivers interviewed in Washington and California said they tune it out. One compared it to living beside railroad tracks.",
+  "section": "basics"
+ },
+ {
+  "q": "Does the music mean the truck has run out of ice cream?",
+  "a": "No. It is a story parents tell children, recorded in Britain, Australia, Denmark and the United States.",
+  "section": "basics"
+ },
+ {
+  "q": "Who invented the ice cream truck?",
+  "a": "Harry Burt of Youngstown, Ohio, is generally credited. He bought 12 refrigerated trucks for his Good Humor bars in 1922 and fitted them with bells.",
+  "section": "history"
+ },
+ {
+  "q": "Who first played music from an ice cream truck?",
+  "a": "The usual answer is Paul Hawkins of Good Humor of California, who put an amplified mechanical music box on a truck during the Depression, according to the ethnomusicologist Daniel Neely's research.",
+  "section": "history"
+ },
+ {
+  "q": "What was hokey-pokey ice cream?",
+  "a": "Cheap street ice cream of the late 1800s, sold by the penny in small paper-wrapped squares. The origin of the name is unsettled.",
+  "section": "history"
+ }
+]
