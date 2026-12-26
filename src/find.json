@@ -1,0 +1,100 @@
+{
+ "name": "The Truck",
+ "titles": {
+  "basics": "Why ice cream trucks play music, and why it sounds like that",
+  "history": "Ice cream vendors before trucks: hokey-pokey and penny licks",
+  "machine": "How an ice cream truck works",
+  "musicbox": "The ice cream truck music box: who makes it, how it works",
+  "noise": "Ice cream truck noise laws: New York, the UK and more",
+  "now": "Are ice cream trucks disappearing?",
+  "songs": "What songs ice cream trucks play, and who wrote them",
+  "trade": "How much ice cream truck drivers make, and what it costs",
+  "turkey": "\"Turkey in the Straw\": the history behind the ice cream song",
+  "world": "Ice cream vans and street vendor tunes around the world"
+ },
+ "noticed": [
+  [
+   "It's three streets away and I can't tell where",
+   "/basics/#how-far-away-can-you-hear-an-ice-cream-truck"
+  ],
+  [
+   "Hello!",
+   "/songs/#what-is-the-ice-cream-truck-song-that-says-hello"
+  ],
+  [
+   "It sounds a bit out of tune",
+   "/basics/#why-does-it-sound-tinny-and-slightly-off"
+  ],
+  [
+   "It gets lower as it goes by",
+   "/basics/#why-does-the-pitch-drop-as-the-truck-drives-past"
+  ],
+  [
+   "It parked and kept playing",
+   "/noise/#is-it-illegal-for-an-ice-cream-truck-to-play-music-while-parked"
+  ],
+  [
+   "It's October and it's still coming",
+   "/trade/#when-is-ice-cream-truck-season"
+  ],
+  [
+   "Two trucks, one corner",
+   "/trade/#are-ice-cream-truck-turf-wars-real"
+  ],
+  [
+   "The garbage truck plays Beethoven",
+   "/world/#why-do-taiwan-s-garbage-trucks-play-beethoven"
+  ],
+  [
+   "The whistle in Mexico City",
+   "/world/#what-is-that-whistle-in-mexico-city"
+  ],
+  [
+   "They changed the song",
+   "/turkey/#what-changed-in-2020"
+  ],
+  [
+   "It has a stop sign on it",
+   "/machine/#why-do-ice-cream-trucks-have-stop-signs-and-flashing-lights"
+  ],
+  [
+   "It's creepy at night",
+   "/now/#why-are-ice-cream-trucks-creepy-in-movies-and-games"
+  ]
+ ],
+ "headings": {
+  "musicbox": {
+   "how-long-is-the-loop": "How long is an ice cream truck song loop?"
+  },
+  "noise": {
+   "what-do-other-american-cities-allow": "What do other American cities allow ice cream trucks to play?"
+  }
+ },
+ "also": {},
+ "nextdoor": {
+  "songs": [
+   {
+    "at": "do-ice-cream-trucks-have-to-pay-for-the-music",
+    "name": "The Split",
+    "url": "https://split.cold.fyi/cases/#is-happy-birthday-still-copyrighted",
+    "text": "Is \"Happy Birthday\" still copyrighted?"
+   }
+  ],
+  "basics": [
+   {
+    "at": "why-does-the-pitch-drop-as-the-truck-drives-past",
+    "name": "The Horn",
+    "url": "https://horn.cold.fyi/how/#why-does-a-passing-horn-drop-in-pitch",
+    "text": "Why does a passing horn drop in pitch?"
+   }
+  ],
+  "world": [
+   {
+    "at": "why-do-taiwan-s-garbage-trucks-play-beethoven",
+    "name": "The Noise",
+    "url": "https://noise.cold.fyi/signals/#why-do-crossings-in-japan-play-bird-songs-and-music",
+    "text": "Why do crossings in Japan play bird songs and music?"
+   }
+  ]
+ }
+}
